@@ -1,0 +1,126 @@
+Build a clean, modern, high-converting landing page for a company called Tribex Portfolios.
+We offer personal branding website development services for:
+
+Fitness Influencers
+
+Models
+
+Makeup Artists
+
+Yoga Instructors
+
+Wellness Creators
+
+Rules:
+
+Use ONLY HTML, CSS, and JavaScript (no backend, no frameworks, no libraries).
+
+Fully responsive on mobile, tablet, and desktop.
+
+Minimal, premium design (white / black / gold tones).
+
+Smooth scroll animation, hover effects, and subtle transitions.
+
+No booking system, no contact forms, no backend.
+
+Sections to include:
+
+1. Hero Section
+
+Headline: “Build Your Personal Brand with a Stunning Portfolio Website”
+
+Subheadline: “Custom websites for fitness influencers, models, makeup artists & wellness creators.”
+
+Two buttons: Get Started and View Samples
+
+Fullscreen background image or modern gradient.
+
+2. About Tribex Portfolios
+
+3–5 line description about your service and mission.
+
+Benefits like: professional identity, more clients, credibility, strong personal brand.
+
+3. Who We Build Websites For
+Four clean cards with images/icons describing:
+
+Fitness Influencers
+
+Models
+
+Makeup Artists
+
+Yoga Instructors
+
+4. Features & What You Get
+A modern grid showing:
+
+Custom Portfolio Design
+
+Fully Mobile Responsive
+
+Bio & About Section
+
+Services Showcase Section
+
+Fast Loading & SEO-Friendly Structure
+
+Downloadable Comp Card / Media Kit (optional static link)
+
+Delivered within 48–72 hours
+
+Unlimited revisions
+
+5. Pricing Section
+Three plans:
+
+Basic – $99
+
+Standard – $149
+
+Premium – $199
+Each plan should list included features.
+
+6. Portfolio Samples
+Showcase 3–6 sample website mockups or placeholders.
+
+7. Why Choose Us
+Bullet points like:
+
+Designed specifically for creators
+
+High-converting layouts
+
+Clean professional branding
+
+Fast delivery
+
+Revision friendly
+
+8. Testimonials
+Add 3–4 influencer-style testimonials with images/placeholders.
+
+9. FAQ Section
+Include 8–10 questions and answers such as delivery time, revisions, what you need from clients, etc.
+
+10. Contact Section
+
+Display only contact information (no forms).
+
+Show:
+
+Email
+
+WhatsApp
+
+Instagram
+
+Location (optional)
+
+11. Footer
+
+Copyright
+
+Navigation links
+
+Ensure the design feels premium, clean, and creator-focused.
