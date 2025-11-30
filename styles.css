@@ -372,6 +372,32 @@ section {
     line-height: 1.7;
 }
 
+.digital-memories {
+    background: linear-gradient(135deg, var(--dark-gray) 0%, var(--black) 100%);
+    color: var(--white);
+    text-align: center;
+}
+
+.digital-memories .section-title {
+    color: var(--white);
+}
+
+.digital-memories .section-subtitle {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.memories-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.memories-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 40px;
+}
+
 .features {
     background: var(--light-gray);
 }
